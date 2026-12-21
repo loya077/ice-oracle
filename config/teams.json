@@ -1,0 +1,263 @@
+{
+  "aliases": {
+    "ARI": "UTA"
+  },
+  "teams": {
+    "ANA": {
+      "name": "Ducks",
+      "city": "Anaheim",
+      "born_day": 22,
+      "life_path": 9,
+      "pinnacle": 1,
+      "animal": "Dog"
+    },
+    "BOS": {
+      "name": "Bruins",
+      "city": "Boston",
+      "born_day": 1,
+      "life_path": 1,
+      "pinnacle": 9,
+      "animal": "Rat"
+    },
+    "BUF": {
+      "name": "Sabres",
+      "city": "Buffalo",
+      "born_day": 22,
+      "life_path": 8,
+      "pinnacle": 22,
+      "animal": "Dog"
+    },
+    "CGY": {
+      "name": "Flames",
+      "city": "Calgary",
+      "born_day": 9,
+      "life_path": 1,
+      "pinnacle": 9,
+      "animal": "Monkey"
+    },
+    "CAR": {
+      "name": "Hurricanes",
+      "city": "Carolina",
+      "born_day": 6,
+      "life_path": 1,
+      "pinnacle": 5,
+      "animal": "Ox"
+    },
+    "CHI": {
+      "name": "Blackhawks",
+      "city": "Chicago",
+      "born_day": 7,
+      "life_path": 7,
+      "pinnacle": 9,
+      "animal": "Tiger"
+    },
+    "COL": {
+      "name": "Avalanche",
+      "city": "Colorado",
+      "born_day": 1,
+      "life_path": 5,
+      "pinnacle": 7,
+      "animal": "Pig"
+    },
+    "CBJ": {
+      "name": "Blue Jackets",
+      "city": "Columbus",
+      "born_day": 7,
+      "life_path": 3,
+      "pinnacle": 33,
+      "animal": "Ox"
+    },
+    "DAL": {
+      "name": "Stars",
+      "city": "Dallas",
+      "born_day": 1,
+      "life_path": 8,
+      "pinnacle": 5,
+      "animal": "Rooster"
+    },
+    "DET": {
+      "name": "Red Wings",
+      "city": "Detroit",
+      "born_day": 5,
+      "life_path": 3,
+      "pinnacle": 7,
+      "animal": "Monkey"
+    },
+    "EDM": {
+      "name": "Oilers",
+      "city": "Edmonton",
+      "born_day": 22,
+      "life_path": 9,
+      "pinnacle": 3,
+      "animal": "Goat"
+    },
+    "FLA": {
+      "name": "Panthers",
+      "city": "Florida",
+      "born_day": 2,
+      "life_path": 1,
+      "pinnacle": 6,
+      "animal": "Rooster"
+    },
+    "LAK": {
+      "name": "Kings",
+      "city": "Los Angeles",
+      "born_day": 5,
+      "life_path": 7,
+      "pinnacle": 11,
+      "animal": "Goat"
+    },
+    "MIN": {
+      "name": "Wild",
+      "city": "Minnesota",
+      "born_day": 7,
+      "life_path": 3,
+      "pinnacle": 33,
+      "animal": "Ox"
+    },
+    "MTL": {
+      "name": "Canadiens",
+      "city": "Montréal",
+      "born_day": 4,
+      "life_path": 8,
+      "pinnacle": 22,
+      "animal": "Rooster"
+    },
+    "NSH": {
+      "name": "Predators",
+      "city": "Nashville",
+      "born_day": 7,
+      "life_path": 3,
+      "pinnacle": 33,
+      "animal": "Ox"
+    },
+    "NJD": {
+      "name": "Devils",
+      "city": "New Jersey",
+      "born_day": 3,
+      "life_path": 11,
+      "pinnacle": 5,
+      "animal": "Dog"
+    },
+    "NYI": {
+      "name": "Islanders",
+      "city": "New York",
+      "born_day": 8,
+      "life_path": 1,
+      "pinnacle": 11,
+      "animal": "Pig"
+    },
+    "NYR": {
+      "name": "Rangers",
+      "city": "New York",
+      "born_day": 8,
+      "life_path": 3,
+      "pinnacle": 22,
+      "animal": "Tiger"
+    },
+    "OTT": {
+      "name": "Senators",
+      "city": "Ottawa",
+      "born_day": 1,
+      "life_path": 1,
+      "pinnacle": 22,
+      "animal": "Monkey"
+    },
+    "PHI": {
+      "name": "Flyers",
+      "city": "Philadelphia",
+      "born_day": 9,
+      "life_path": 33,
+      "pinnacle": 6,
+      "animal": "Horse"
+    },
+    "PIT": {
+      "name": "Penguins",
+      "city": "Pittsburgh",
+      "born_day": 11,
+      "life_path": 8,
+      "pinnacle": 6,
+      "animal": "Goat"
+    },
+    "SJS": {
+      "name": "Sharks",
+      "city": "San Jose",
+      "born_day": 6,
+      "life_path": 7,
+      "pinnacle": 7,
+      "animal": "Dog"
+    },
+    "SEA": {
+      "name": "Kraken",
+      "city": "Seattle",
+      "born_day": 4,
+      "life_path": 9,
+      "pinnacle": 7,
+      "animal": "Dog"
+    },
+    "STL": {
+      "name": "Blues",
+      "city": "St. Louis",
+      "born_day": 5,
+      "life_path": 7,
+      "pinnacle": 11,
+      "animal": "Goat"
+    },
+    "TBL": {
+      "name": "Lightning",
+      "city": "Tampa Bay",
+      "born_day": 6,
+      "life_path": 1,
+      "pinnacle": 7,
+      "animal": "Horse"
+    },
+    "TOR": {
+      "name": "Maple Leafs",
+      "city": "Toronto",
+      "born_day": 22,
+      "life_path": 6,
+      "pinnacle": 11,
+      "animal": "Snake"
+    },
+    "UTA": {
+      "name": "Mammoth",
+      "city": "Utah",
+      "born_day": 9,
+      "life_path": 3,
+      "pinnacle": 4,
+      "animal": "Dragon"
+    },
+    "VAN": {
+      "name": "Canucks",
+      "city": "Vancouver",
+      "born_day": 22,
+      "life_path": 8,
+      "pinnacle": 22,
+      "animal": "Dog"
+    },
+    "VGK": {
+      "name": "Golden Knights",
+      "city": "Vegas",
+      "born_day": 22,
+      "life_path": 6,
+      "pinnacle": 33,
+      "animal": "Monkey"
+    },
+    "WSH": {
+      "name": "Capitals",
+      "city": "Washington",
+      "born_day": 9,
+      "life_path": 4,
+      "pinnacle": 3,
+      "animal": "Tiger"
+    },
+    "WPG": {
+      "name": "Jets",
+      "city": "Winnipeg",
+      "born_day": 6,
+      "life_path": 7,
+      "pinnacle": 3,
+      "animal": "Cat"
+    }
+  }
+}
