@@ -21,7 +21,19 @@ class Readings(unittest.TestCase):
         self.assertEqual([reduce(n) for n in (20, 29, 22, 31, 33, 38)], [11, 11, 22, 4, 33, 11])
         self.assertEqual([num_rel(*p)[0] for p in ((9, 11), (33, 9), (7, 11), (1, 7), (7, 8), (11, 11), (1, 2))], [-3, 2, 4, 2, -3, 3, 0])
         self.assertEqual([animal_rel(*p)[0] for p in (("Rat", "Horse"), ("Tiger", "Horse"), ("Rat", "Ox"), ("Horse", "Horse"))], [-3, 3, 4, 0])
-        self.assertEqual(score_team(FULL, {"day": 11, "life_path": 11, "animal": "Ox"})["num"], 48)
+        self.assertEqual(score_team(FULL, {"day": 11, "life_path": 11, "animal": "Ox"})["num"], 24)
+
+    def test_pinnacle_counts_only_on_exact_match(self):
+        def pin(n, day, lp):
+            f = score_team({**FULL, "pinnacle": n}, {"day": day, "life_path": lp, "animal": "Ox"})["factors"]
+            return sum(x["weighted"] for x in f if x["factor"] == "Pinnacle")
+        self.assertEqual(pin(3, 3, 7), 9)       # matches the day
+        self.assertEqual(pin(7, 3, 7), 9)       # matches the life path
+        self.assertEqual(pin(22, 22, 22), 18)   # matches both
+        self.assertEqual(pin(11, 3, 7), 0)      # no soulmate or master points
+        self.assertEqual(pin(33, 1, 2), 0)      # no master points
+        self.assertEqual(pin(4, 1, 7), 0)       # no friendly points
+        self.assertEqual(pin(9, 1, 11), 0)      # no enemy penalty
 
     def test_dates(self):
         self.assertEqual(game_numbers("2026-12-21"), {"day": 3, "life_path": 7, "animal": "Horse"})

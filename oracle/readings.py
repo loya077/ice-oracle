@@ -134,7 +134,7 @@ def animal_rel(a, b):
 # ---------------------------------------------------------------- team score
 
 WEIGHTS = (("born_day", "Born day", 1), ("life_path", "Life path", 2), ("pinnacle", "Pinnacle", 3))
-NUM_MAX = 4 * 2 * (3 + 2 + 1)  # 48
+NUM_MAX = 48  # fixed scale for numerology points
 AST_MAX = 4
 
 
@@ -146,6 +146,8 @@ def score_team(profile, gnums):
         tn = profile[key]
         for gkey, glabel in (("life_path", "game life path"), ("day", "game day")):
             pts, rel = num_rel(tn, gnums[gkey])
+            if key == "pinnacle" and tn != gnums[gkey]:
+                pts, rel = 0, "No match"  # owner's rule: a pinnacle counts only on an exact match
             num += pts * w
             factors.append({"factor": label, "team": tn, "vs": glabel, "game": gnums[gkey],
                             "rel": rel, "points": pts, "weight": w, "weighted": pts * w})

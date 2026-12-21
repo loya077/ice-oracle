@@ -30,7 +30,8 @@
   const complete = t => t.animal != null && FIELDS.every(([k]) => t[k] != null);
   function score(t, gn) {
     const factors = FIELDS.flatMap(([k, label, w]) => [["life_path", "game life path"], ["day", "game day"]].map(([gk, vs]) => {
-      const [pts, rel] = numRel(t[k], gn[gk]);
+      // A pinnacle counts only when it exactly matches the game number.
+      const [pts, rel] = k === "pinnacle" && t[k] !== gn[gk] ? [0, "No match"] : numRel(t[k], gn[gk]);
       return { label, team: t[k], vs, game: gn[gk], rel, pts, w };
     }));
     const [astro, astroRel] = animalRel(t.animal, gn.animal);
@@ -167,7 +168,7 @@
     return `<div class="panel read"><h2>${tname(team)}</h2><div class="tablewrap"><table>
       <thead><tr><th>Team number</th><th>Against</th><th>Relationship</th><th class="r">Pts × wt</th><th class="r">Score</th></tr></thead><tbody>
       ${r.factors.map(f => `<tr><td>${f.label} <b>${f.team}</b></td><td>${f.vs} <b>${f.game}</b></td><td>${f.rel}</td><td class="r">${sgn(f.pts)} × ${f.w}</td><td class="r ${c(f.pts)}">${sgn(f.pts * f.w)}</td></tr>`).join("")}
-      <tr class="tot"><td colspan="4">Numerology (max 48)</td><td class="r">${sgn(r.num)}</td></tr>
+      <tr class="tot"><td colspan="4">Numerology total</td><td class="r">${sgn(r.num)}</td></tr>
       <tr><td>Animal <b>${t.animal}</b></td><td>year <b>${gn.animal}</b></td><td>${r.astroRel}</td><td></td><td class="r ${c(r.astro)}">${sgn(r.astro)}</td></tr>
       <tr class="tot"><td colspan="4">Readings score</td><td class="r read-ink">${val.toFixed(2)}</td></tr></tbody></table></div></div>`;
   }
@@ -278,7 +279,7 @@
     $app.innerHTML = `<div class="weekbar"><h1>Settings</h1></div><div class="panel">
       ${slider("influence", "Readings influence", "0 picks on strength and home ice only. Raise it to let your readings move the picks.", "inf")}
       ${slider("w_astro", "Astrology weight", "Team animal against the year's animal.")}
-      ${slider("w_num", "Numerology weight", "Born day, life path and pinnacle against the game date.")}
+      ${slider("w_num", "Numerology weight", "Born day, life path and pinnacle against the game date. A pinnacle counts only when it exactly matches the game day or game life path.")}
       <div class="seg"><button id="reset">Reset to 0 / 25 / 75</button><span class="muted small" id="saved" role="status" style="align-self:center"></span></div></div>
       <p class="note">Slate and backtest change right away. The ledger uses these settings at the next refresh; games that have started keep the pick they had.</p>`;
     const say = t => { if ($("saved")) $("saved").textContent = t; };
