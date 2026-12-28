@@ -9878,7 +9878,9 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "favor",
-      "readings_fav": "CHI"
+      "readings_fav": "CHI",
+      "outcome": "loss",
+      "score": "PHI 1, CHI 3"
     },
     "2026020614": {
       "id": "2026020614",
@@ -9892,7 +9894,9 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "favor",
-      "readings_fav": "NYR"
+      "readings_fav": "NYR",
+      "outcome": "loss",
+      "score": "NYR 4, STL 2"
     },
     "2026020613": {
       "id": "2026020613",
@@ -9906,7 +9910,9 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "favor",
-      "readings_fav": "CBJ"
+      "readings_fav": "CBJ",
+      "outcome": "win",
+      "score": "EDM 4, CBJ 3 (OT)"
     },
     "2026020615": {
       "id": "2026020615",
@@ -9920,7 +9926,9 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "agree",
-      "readings_fav": "MTL"
+      "readings_fav": "MTL",
+      "outcome": "win",
+      "score": "DAL 2, MTL 3 (OT)"
     },
     "2026020616": {
       "id": "2026020616",
@@ -9934,7 +9942,9 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "agree",
-      "readings_fav": "NJD"
+      "readings_fav": "NJD",
+      "outcome": "loss",
+      "score": "BOS 4, NJD 1"
     },
     "2026020617": {
       "id": "2026020617",
@@ -9948,7 +9958,9 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "agree",
-      "readings_fav": "OTT"
+      "readings_fav": "OTT",
+      "outcome": "loss",
+      "score": "OTT 1, NYI 2"
     },
     "2026020618": {
       "id": "2026020618",
@@ -9962,7 +9974,143 @@
       "source": "live",
       "saved_at": "2026-12-27T16:47:09+00:00",
       "readings": "favor",
-      "readings_fav": "ANA"
+      "readings_fav": "ANA",
+      "outcome": "loss",
+      "score": "COL 3, ANA 4"
+    },
+    "2026020619": {
+      "id": "2026020619",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "VGK",
+      "home": "MIN",
+      "pick": "MIN",
+      "p_home": 0.5862,
+      "conf": 0.5862,
+      "source": "late",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "agree",
+      "readings_fav": "MIN"
+    },
+    "2026020620": {
+      "id": "2026020620",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "DET",
+      "home": "BUF",
+      "pick": "BUF",
+      "p_home": 0.6667,
+      "conf": 0.6667,
+      "source": "live",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "agree",
+      "readings_fav": "BUF",
+      "odds": {
+        "home": -130,
+        "away": 110,
+        "book": "DraftKings",
+        "at": "2026-12-28T20:30:37Z"
+      }
+    },
+    "2026020621": {
+      "id": "2026020621",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "NSH",
+      "home": "FLA",
+      "pick": "FLA",
+      "p_home": 0.5988,
+      "conf": 0.5988,
+      "source": "live",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "agree",
+      "readings_fav": "FLA",
+      "odds": {
+        "home": -175,
+        "away": 145,
+        "book": "DraftKings",
+        "at": "2026-12-28T20:30:37Z"
+      }
+    },
+    "2026020622": {
+      "id": "2026020622",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "EDM",
+      "home": "WSH",
+      "pick": "WSH",
+      "p_home": 0.5097,
+      "conf": 0.5097,
+      "source": "live",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "agree",
+      "readings_fav": "WSH",
+      "odds": {
+        "home": -170,
+        "away": 142,
+        "book": "DraftKings",
+        "at": "2026-12-28T20:30:37Z"
+      }
+    },
+    "2026020623": {
+      "id": "2026020623",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "TBL",
+      "home": "CAR",
+      "pick": "CAR",
+      "p_home": 0.7049,
+      "conf": 0.7049,
+      "source": "live",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "agree",
+      "readings_fav": "CAR",
+      "odds": {
+        "home": -238,
+        "away": 195,
+        "book": "DraftKings",
+        "at": "2026-12-28T20:30:37Z"
+      }
+    },
+    "2026020624": {
+      "id": "2026020624",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "SJS",
+      "home": "WPG",
+      "pick": "WPG",
+      "p_home": 0.6425,
+      "conf": 0.6425,
+      "source": "live",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "favor",
+      "readings_fav": "SJS",
+      "odds": {
+        "home": -142,
+        "away": 120,
+        "book": "DraftKings",
+        "at": "2026-12-28T20:30:37Z"
+      }
+    },
+    "2026020625": {
+      "id": "2026020625",
+      "season": 2026,
+      "gameday": "2026-12-28",
+      "away": "LAK",
+      "home": "VAN",
+      "pick": "LAK",
+      "p_home": 0.377,
+      "conf": 0.623,
+      "source": "live",
+      "saved_at": "2026-12-28T20:37:10+00:00",
+      "readings": "favor",
+      "readings_fav": "VAN",
+      "odds": {
+        "home": 195,
+        "away": -238,
+        "book": "DraftKings",
+        "at": "2026-12-28T20:30:37Z"
+      }
     }
   }
 }
