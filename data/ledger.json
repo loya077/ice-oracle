@@ -10144,7 +10144,9 @@
         "away": 124,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "CBJ 4, MTL 3"
     },
     "2026020627": {
       "id": "2026020627",
@@ -10164,7 +10166,9 @@
         "away": 130,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "DAL 2, OTT 5"
     },
     "2026020628": {
       "id": "2026020628",
@@ -10184,7 +10188,9 @@
         "away": 105,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "NSH 5, TBL 4 (SO)"
     },
     "2026020629": {
       "id": "2026020629",
@@ -10204,7 +10210,9 @@
         "away": 130,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "DET 4, NYR 5"
     },
     "2026020630": {
       "id": "2026020630",
@@ -10224,7 +10232,9 @@
         "away": -225,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "CAR 7, PIT 4"
     },
     "2026020631": {
       "id": "2026020631",
@@ -10244,7 +10254,9 @@
         "away": -180,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "VGK 5, CHI 2"
     },
     "2026020632": {
       "id": "2026020632",
@@ -10264,7 +10276,9 @@
         "away": 105,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "SJS 1, CGY 5"
     },
     "2026020633": {
       "id": "2026020633",
@@ -10284,7 +10298,9 @@
         "away": 170,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "STL 3, COL 5"
     },
     "2026020634": {
       "id": "2026020634",
@@ -10304,7 +10320,9 @@
         "away": -115,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "NJD 2, UTA 5"
     },
     "2026020635": {
       "id": "2026020635",
@@ -10324,7 +10342,9 @@
         "away": -135,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
-      }
+      },
+      "outcome": "win",
+      "score": "PHI 1, SEA 3"
     },
     "2026020636": {
       "id": "2026020636",
@@ -10344,6 +10364,102 @@
         "away": -108,
         "book": "DraftKings",
         "at": "2026-12-29T17:30:39Z"
+      },
+      "outcome": "loss",
+      "score": "TOR 5, ANA 2"
+    },
+    "2026020637": {
+      "id": "2026020637",
+      "season": 2026,
+      "gameday": "2026-12-30",
+      "away": "WSH",
+      "home": "NYI",
+      "pick": "WSH",
+      "p_home": 0.4806,
+      "conf": 0.5194,
+      "source": "late",
+      "saved_at": "2026-12-30T21:17:26+00:00",
+      "readings": "agree",
+      "readings_fav": "WSH"
+    },
+    "2026020638": {
+      "id": "2026020638",
+      "season": 2026,
+      "gameday": "2026-12-30",
+      "away": "BUF",
+      "home": "FLA",
+      "pick": "FLA",
+      "p_home": 0.5556,
+      "conf": 0.5556,
+      "source": "live",
+      "saved_at": "2026-12-30T21:17:26+00:00",
+      "readings": "even",
+      "readings_fav": null,
+      "odds": {
+        "home": -185,
+        "away": 154,
+        "book": "DraftKings",
+        "at": "2026-12-30T21:00:38Z"
+      }
+    },
+    "2026020639": {
+      "id": "2026020639",
+      "season": 2026,
+      "gameday": "2026-12-30",
+      "away": "EDM",
+      "home": "BOS",
+      "pick": "EDM",
+      "p_home": 0.481,
+      "conf": 0.519,
+      "source": "live",
+      "saved_at": "2026-12-30T21:17:26+00:00",
+      "readings": "agree",
+      "readings_fav": "EDM",
+      "odds": {
+        "home": 114,
+        "away": -135,
+        "book": "DraftKings",
+        "at": "2026-12-30T21:00:38Z"
+      }
+    },
+    "2026020640": {
+      "id": "2026020640",
+      "season": 2026,
+      "gameday": "2026-12-30",
+      "away": "SEA",
+      "home": "VAN",
+      "pick": "SEA",
+      "p_home": 0.4168,
+      "conf": 0.5832,
+      "source": "live",
+      "saved_at": "2026-12-30T21:17:26+00:00",
+      "readings": "agree",
+      "readings_fav": "SEA",
+      "odds": {
+        "home": -108,
+        "away": -112,
+        "book": "DraftKings",
+        "at": "2026-12-30T21:00:38Z"
+      }
+    },
+    "2026020641": {
+      "id": "2026020641",
+      "season": 2026,
+      "gameday": "2026-12-30",
+      "away": "TOR",
+      "home": "LAK",
+      "pick": "LAK",
+      "p_home": 0.6211,
+      "conf": 0.6211,
+      "source": "live",
+      "saved_at": "2026-12-30T21:17:26+00:00",
+      "readings": "favor",
+      "readings_fav": "TOR",
+      "odds": {
+        "home": -155,
+        "away": 130,
+        "book": "DraftKings",
+        "at": "2026-12-30T21:00:38Z"
       }
     }
   }
