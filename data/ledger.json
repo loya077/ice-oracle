@@ -10490,7 +10490,9 @@
         "away": 170,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "win",
+      "score": "PIT 3, OTT 6"
     },
     "2026020643": {
       "id": "2026020643",
@@ -10510,7 +10512,9 @@
         "away": -290,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "win",
+      "score": "CAR 5, DET 3"
     },
     "2026020644": {
       "id": "2026020644",
@@ -10530,7 +10534,9 @@
         "away": -112,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "MTL 4, TBL 1"
     },
     "2026020645": {
       "id": "2026020645",
@@ -10550,7 +10556,9 @@
         "away": -112,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "win",
+      "score": "WSH 8, CBJ 3"
     },
     "2026020646": {
       "id": "2026020646",
@@ -10570,7 +10578,9 @@
         "away": 130,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "STL 4, VGK 2"
     },
     "2026020647": {
       "id": "2026020647",
@@ -10590,7 +10600,9 @@
         "away": -130,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "COL 1, UTA 2"
     },
     "2026020648": {
       "id": "2026020648",
@@ -10610,7 +10622,9 @@
         "away": -135,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "WPG 2, CGY 5"
     },
     "2026020649": {
       "id": "2026020649",
@@ -10630,6 +10644,108 @@
         "away": 114,
         "book": "DraftKings",
         "at": "2026-12-31T17:30:38Z"
+      },
+      "outcome": "loss",
+      "score": "NYR 5, DAL 4"
+    },
+    "2026020650": {
+      "id": "2026020650",
+      "season": 2026,
+      "gameday": "2027-01-01",
+      "away": "FLA",
+      "home": "NSH",
+      "pick": "NSH",
+      "p_home": 0.5103,
+      "conf": 0.5103,
+      "source": "live",
+      "saved_at": "2027-01-01T17:55:35+00:00",
+      "readings": "favor",
+      "readings_fav": "FLA",
+      "odds": {
+        "home": 120,
+        "away": -142,
+        "book": "DraftKings",
+        "at": "2027-01-01T17:30:38Z"
+      }
+    },
+    "2026020651": {
+      "id": "2026020651",
+      "season": 2026,
+      "gameday": "2027-01-01",
+      "away": "BOS",
+      "home": "CHI",
+      "pick": "BOS",
+      "p_home": 0.4083,
+      "conf": 0.5917,
+      "source": "live",
+      "saved_at": "2027-01-01T17:55:35+00:00",
+      "readings": "favor",
+      "readings_fav": "CHI",
+      "odds": {
+        "home": 120,
+        "away": -142,
+        "book": "DraftKings",
+        "at": "2027-01-01T17:30:38Z"
+      }
+    },
+    "2026020652": {
+      "id": "2026020652",
+      "season": 2026,
+      "gameday": "2027-01-01",
+      "away": "NJD",
+      "home": "ANA",
+      "pick": "NJD",
+      "p_home": 0.4596,
+      "conf": 0.5404,
+      "source": "live",
+      "saved_at": "2027-01-01T17:55:35+00:00",
+      "readings": "favor",
+      "readings_fav": "ANA",
+      "odds": {
+        "home": 124,
+        "away": -148,
+        "book": "DraftKings",
+        "at": "2027-01-01T17:30:38Z"
+      }
+    },
+    "2026020653": {
+      "id": "2026020653",
+      "season": 2026,
+      "gameday": "2027-01-01",
+      "away": "PHI",
+      "home": "SJS",
+      "pick": "SJS",
+      "p_home": 0.5102,
+      "conf": 0.5102,
+      "source": "live",
+      "saved_at": "2027-01-01T17:55:35+00:00",
+      "readings": "agree",
+      "readings_fav": "SJS",
+      "odds": {
+        "home": -118,
+        "away": -102,
+        "book": "DraftKings",
+        "at": "2027-01-01T17:30:38Z"
+      }
+    },
+    "2026020654": {
+      "id": "2026020654",
+      "season": 2026,
+      "gameday": "2027-01-01",
+      "away": "MIN",
+      "home": "PIT",
+      "pick": "MIN",
+      "p_home": 0.4359,
+      "conf": 0.5641,
+      "source": "live",
+      "saved_at": "2027-01-01T17:55:35+00:00",
+      "readings": "favor",
+      "readings_fav": "PIT",
+      "odds": {
+        "home": 180,
+        "away": -218,
+        "book": "DraftKings",
+        "at": "2027-01-01T17:30:38Z"
       }
     }
   }
