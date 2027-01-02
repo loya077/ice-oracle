@@ -10666,7 +10666,9 @@
         "away": -142,
         "book": "DraftKings",
         "at": "2027-01-01T17:30:38Z"
-      }
+      },
+      "outcome": "win",
+      "score": "FLA 3, NSH 4 (SO)"
     },
     "2026020651": {
       "id": "2026020651",
@@ -10686,7 +10688,9 @@
         "away": -142,
         "book": "DraftKings",
         "at": "2027-01-01T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "BOS 2, CHI 3"
     },
     "2026020652": {
       "id": "2026020652",
@@ -10706,7 +10710,9 @@
         "away": -148,
         "book": "DraftKings",
         "at": "2027-01-01T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "NJD 1, ANA 3"
     },
     "2026020653": {
       "id": "2026020653",
@@ -10726,7 +10732,9 @@
         "away": -102,
         "book": "DraftKings",
         "at": "2027-01-01T17:30:38Z"
-      }
+      },
+      "outcome": "loss",
+      "score": "PHI 2, SJS 1"
     },
     "2026020654": {
       "id": "2026020654",
@@ -10746,7 +10754,205 @@
         "away": -218,
         "book": "DraftKings",
         "at": "2027-01-01T17:30:38Z"
-      }
+      },
+      "outcome": "win",
+      "score": "MIN 5, PIT 2"
+    },
+    "2026020656": {
+      "id": "2026020656",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "MTL",
+      "home": "FLA",
+      "pick": "FLA",
+      "p_home": 0.5572,
+      "conf": 0.5572,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "even",
+      "readings_fav": null
+    },
+    "2026020655": {
+      "id": "2026020655",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "EDM",
+      "home": "DET",
+      "pick": "EDM",
+      "p_home": 0.4168,
+      "conf": 0.5832,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "favor",
+      "readings_fav": "DET"
+    },
+    "2026020657": {
+      "id": "2026020657",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "BUF",
+      "home": "TBL",
+      "pick": "TBL",
+      "p_home": 0.5388,
+      "conf": 0.5388,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "favor",
+      "readings_fav": "BUF"
+    },
+    "2026020658": {
+      "id": "2026020658",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "OTT",
+      "home": "WSH",
+      "pick": "WSH",
+      "p_home": 0.5577,
+      "conf": 0.5577,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "favor",
+      "readings_fav": "OTT"
+    },
+    "2026020659": {
+      "id": "2026020659",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "NSH",
+      "home": "CAR",
+      "pick": "CAR",
+      "p_home": 0.7463,
+      "conf": 0.7463,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "agree",
+      "readings_fav": "CAR"
+    },
+    "2026020660": {
+      "id": "2026020660",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "BOS",
+      "home": "CBJ",
+      "pick": "CBJ",
+      "p_home": 0.5379,
+      "conf": 0.5379,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "agree",
+      "readings_fav": "CBJ"
+    },
+    "2026020661": {
+      "id": "2026020661",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "STL",
+      "home": "MIN",
+      "pick": "MIN",
+      "p_home": 0.6117,
+      "conf": 0.6117,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "favor",
+      "readings_fav": "STL"
+    },
+    "2026020662": {
+      "id": "2026020662",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "CGY",
+      "home": "WPG",
+      "pick": "WPG",
+      "p_home": 0.6205,
+      "conf": 0.6205,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "even",
+      "readings_fav": null
+    },
+    "2026020663": {
+      "id": "2026020663",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "TOR",
+      "home": "SJS",
+      "pick": "SJS",
+      "p_home": 0.5679,
+      "conf": 0.5679,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "agree",
+      "readings_fav": "SJS"
+    },
+    "2026020664": {
+      "id": "2026020664",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "CHI",
+      "home": "DAL",
+      "pick": "DAL",
+      "p_home": 0.7321,
+      "conf": 0.7321,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "agree",
+      "readings_fav": "DAL"
+    },
+    "2026020665": {
+      "id": "2026020665",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "NJD",
+      "home": "LAK",
+      "pick": "NJD",
+      "p_home": 0.4841,
+      "conf": 0.5159,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "agree",
+      "readings_fav": "NJD"
+    },
+    "2026020666": {
+      "id": "2026020666",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "VAN",
+      "home": "UTA",
+      "pick": "UTA",
+      "p_home": 0.7474,
+      "conf": 0.7474,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "favor",
+      "readings_fav": "VAN"
+    },
+    "2026020667": {
+      "id": "2026020667",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "COL",
+      "home": "VGK",
+      "pick": "COL",
+      "p_home": 0.4732,
+      "conf": 0.5268,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "agree",
+      "readings_fav": "COL"
+    },
+    "2026020668": {
+      "id": "2026020668",
+      "season": 2026,
+      "gameday": "2027-01-02",
+      "away": "NYI",
+      "home": "SEA",
+      "pick": "SEA",
+      "p_home": 0.5036,
+      "conf": 0.5036,
+      "source": "live",
+      "saved_at": "2027-01-02T16:44:57+00:00",
+      "readings": "favor",
+      "readings_fav": "NYI"
     }
   }
 }
